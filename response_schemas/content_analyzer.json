@@ -1,0 +1,21 @@
+{
+  "agent_name": "Content Analyzer",
+  "agent_id": "699a2c8e7a83a1f004cc0d46",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "analysis": {
+      "tone": "string",
+      "style": "string",
+      "structure": "string",
+      "key_themes": ["string"],
+      "sentiment": "string",
+      "readability": "string",
+      "target_audience": "string",
+      "distinctive_patterns": "string"
+    },
+    "generated_content": "string",
+    "summary": "string"
+  }
+}

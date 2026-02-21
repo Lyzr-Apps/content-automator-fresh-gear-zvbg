@@ -1,0 +1,40 @@
+{
+  "agent_name": "Content Analyzer",
+  "agent_id": "699a2c8e7a83a1f004cc0d46",
+  "description": "Analyzes content samples for tone, style, structure, key themes, sentiment, and readability. Then creates new content matching the analyzed patterns.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis": {
+      "tone": "string",
+      "style": "string",
+      "structure": "string",
+      "key_themes": [
+        "string"
+      ],
+      "sentiment": "string",
+      "readability": "string",
+      "target_audience": "string",
+      "distinctive_patterns": "string"
+    },
+    "generated_content": "string",
+    "summary": "string"
+  },
+  "example_response": {
+    "analysis": {
+      "tone": "sample string",
+      "style": "sample string",
+      "structure": "sample string",
+      "key_themes": [
+        "sample string"
+      ],
+      "sentiment": "sample string",
+      "readability": "sample string",
+      "target_audience": "sample string",
+      "distinctive_patterns": "sample string"
+    },
+    "generated_content": "sample string",
+    "summary": "sample string"
+  }
+}

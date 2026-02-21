@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Content Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_analyzer_agent",
+      "type": "Agent",
+      "label": "Content Analyzer",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis & Generated Content",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "content_analyzer_agent"
+    },
+    {
+      "source": "content_analyzer_agent",
+      "target": "output_node"
+    }
+  ]
+}
